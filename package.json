@@ -1,0 +1,28 @@
+{
+  "name": "seg2_w15",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l1f23bsse0177/seg2_w15.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/l1f23bsse0177/seg2_w15/issues"
+  },
+  "homepage": "https://github.com/l1f23bsse0177/seg2_w15#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^18.3.0"
+  }
+}
