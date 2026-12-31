@@ -15,4 +15,3 @@ jobs:
           npx parcel build "src/index.html" --dist-dir "dist" --public-url: "/"
           npx htmlhint "src/*.html"
           npx stylelint "styles/*.css"
-  
